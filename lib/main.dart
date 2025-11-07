@@ -44,13 +44,11 @@ class CarShowroomPage extends StatelessWidget {
                 ),
               ),
             ),
-            // Car Card 1
             CarCard(
               imageUrl: 'https://hips.hearstapps.com/hmg-prod/images/2025-tesla-model-x-6734b3d48460d.jpg?crop=0.633xw:0.507xh;0.201xw,0.236xh&resize=1200:*',
               carName: 'Tesla Model S',
               price: '\$75,000',
             ),
-            // Car Card 2
             CarCard(
               imageUrl: 'https://imgd.aeplcdn.com/664x374/n/3te3bbb_1676645.png?q=80',
               carName: 'BMW X5',
@@ -103,7 +101,6 @@ class CarCard extends StatelessWidget {
           SizedBox(height: 8),
           ElevatedButton(
             onPressed: () {
-              // Add action here
             },
             child: Text('Book Now'),
           ),
